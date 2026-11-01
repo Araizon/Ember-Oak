@@ -61,7 +61,7 @@ export const BrandStory: React.FC = () => {
           <div className="lg:col-span-6 relative">
             <div className="relative rounded-2xl overflow-hidden border border-stone-800 shadow-2xl">
               <img
-                src="/src/assets/images/ember_restaurant_interior_1793550876304.jpg"
+                src="/images/ember_restaurant_interior.jpg"
                 alt="The exhibition hearth kitchen and dining room at Ember & Oak"
                 className="w-full h-[460px] sm:h-[540px] object-cover object-center"
                 referrerPolicy="no-referrer"

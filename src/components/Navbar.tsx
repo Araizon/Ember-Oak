@@ -90,15 +90,17 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenReservation }) => {
             {/* Primary Reservation CTA */}
             <button
               onClick={onOpenReservation}
-              className="px-4 sm:px-5 py-2.5 rounded-lg text-xs font-bold tracking-widest uppercase bg-[#c27847] hover:bg-[#d97736] text-[#0c0a09] transition-all shadow-lg shadow-[#c27847]/20 active:scale-95 whitespace-nowrap cursor-pointer"
+              className="px-3 sm:px-5 py-2 sm:py-2.5 rounded-lg text-xs font-bold tracking-widest uppercase bg-[#c27847] hover:bg-[#d97736] text-[#0c0a09] transition-all shadow-lg shadow-[#c27847]/20 active:scale-95 whitespace-nowrap cursor-pointer"
             >
-              Reserve a Table
+              <span className="hidden sm:inline">Reserve a Table</span>
+              <span className="sm:hidden">Reserve</span>
             </button>
 
             {/* Mobile menu trigger */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-2 rounded-lg bg-stone-900/80 border border-stone-800 text-stone-300 hover:text-white"
+              aria-label="Toggle navigation menu"
+              className="lg:hidden p-2 rounded-lg bg-stone-900/80 border border-stone-800 text-stone-300 hover:text-white cursor-pointer"
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <MenuIcon className="w-5 h-5" />}
             </button>
@@ -108,24 +110,37 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenReservation }) => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#0c0a09]/98 border-b border-stone-800 px-6 py-6 space-y-4 animate-fade-in">
-          <nav className="flex flex-col gap-4 text-sm uppercase tracking-widest font-semibold text-stone-300">
+        <div className="lg:hidden bg-[#0c0a09]/98 border-b border-stone-800 px-6 py-6 space-y-5 animate-fade-in shadow-2xl">
+          <nav className="flex flex-col gap-3 text-sm uppercase tracking-widest font-semibold text-stone-300">
             {navLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="py-1 hover:text-[#c27847] transition-colors"
+                className="py-2 px-3 rounded-lg hover:bg-stone-900/80 hover:text-[#c27847] transition-colors"
               >
                 {link.label}
               </a>
             ))}
           </nav>
+          
+          <div className="pt-2">
+            <button
+              onClick={() => {
+                setMobileMenuOpen(false);
+                onOpenReservation();
+              }}
+              className="w-full py-3 rounded-xl text-xs font-bold tracking-widest uppercase bg-[#c27847] hover:bg-[#d97736] text-[#0c0a09] transition-all shadow-lg shadow-[#c27847]/20 active:scale-98 cursor-pointer flex items-center justify-center gap-2"
+            >
+              Reserve a Table
+            </button>
+          </div>
+
           <div className="pt-4 border-t border-stone-800 flex items-center justify-between">
             <span className="text-xs text-stone-400">Hearth Ambiance:</span>
             <button
               onClick={toggleSound}
-              className="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-700 text-stone-300"
+              className="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-700 text-stone-300 hover:border-[#c27847] transition-colors cursor-pointer"
             >
               {isPlayingAudio ? <Volume2 className="w-4 h-4 text-[#c27847]" /> : <VolumeX className="w-4 h-4" />}
               {isPlayingAudio ? 'Sound Playing' : 'Enable Sound'}

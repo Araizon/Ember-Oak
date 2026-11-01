@@ -10,7 +10,7 @@ export const ChefSection: React.FC = () => {
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-2xl overflow-hidden border border-stone-800 shadow-2xl aspect-[3/4] bg-stone-950 max-w-md mx-auto">
               <img
-                src="/src/assets/images/chef_marcus_portrait_1793550877143.jpg"
+                src="/images/chef_marcus_portrait.jpg"
                 alt="Executive Chef Marcus Vance in front of the wood-fired hearth"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
