@@ -1,0 +1,6 @@
+{
+  "name": "DevSkills Pro - All-in-One Agent & Engineering Skill Suite",
+  "description": "Comprehensive suite of installed agent skills: UI/UX Pro Max, Vercel Agent Skills, OWASP Top 10 Security, Technical SEO, Claude Skill Registry, Awesome Copilot, and Dev Workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

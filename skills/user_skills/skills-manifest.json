@@ -1,0 +1,76 @@
+{
+  "installedAt": "2026-11-01T08:24:00Z",
+  "totalSkills": 7,
+  "skills": [
+    {
+      "id": "ui-ux-pro-max",
+      "name": "UI/UX Pro Max",
+      "category": "Design & Frontend",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "version": "2.5.0",
+      "description": "Modern UI/UX design intelligence, design token scales, contrast rules, anti-slop principles, micro-interactions, and component architecture.",
+      "path": "/skills/user_skills/ui-ux-pro-max/SKILL.md",
+      "badgeColor": "emerald"
+    },
+    {
+      "id": "vercel-agent-skills",
+      "name": "Vercel Agent Skills",
+      "category": "Performance & Architecture",
+      "repository": "https://github.com/vercel-labs/agent-skills",
+      "version": "1.8.0",
+      "description": "Vercel & modern React web application architecture, Core Web Vitals optimization, streaming SSR, edge functions, and bundle splitting.",
+      "path": "/skills/user_skills/vercel-agent-skills/SKILL.md",
+      "badgeColor": "cyan"
+    },
+    {
+      "id": "mthines-agent-skills",
+      "name": "Agent Dev Workflows",
+      "category": "Testing & Code Quality",
+      "repository": "https://github.com/mthines/agent-skills",
+      "version": "1.4.2",
+      "description": "Autonomous developer workflow, Test-Driven Development (TDD), refactoring patterns, clean architecture, and type safety.",
+      "path": "/skills/user_skills/mthines-agent-skills/SKILL.md",
+      "badgeColor": "violet"
+    },
+    {
+      "id": "claude-skill-registry",
+      "name": "Claude Skill Registry",
+      "category": "AI Agent Protocols",
+      "repository": "https://github.com/majiayu000/claude-skill-registry",
+      "version": "3.1.0",
+      "description": "Curated registry of Claude agent skills, XML structured prompting, tool calling orchestration, and Chain-of-Thought reasoning schemas.",
+      "path": "/skills/user_skills/claude-skill-registry/SKILL.md",
+      "badgeColor": "amber"
+    },
+    {
+      "id": "awesome-copilot",
+      "name": "Awesome Copilot",
+      "category": "IDE & Developer Prompts",
+      "repository": "https://github.com/github/awesome-copilot",
+      "version": "2.2.0",
+      "description": "GitHub Copilot instructions, workspace configuration (.github/copilot-instructions.md), slash commands, and prompt engineering recipes.",
+      "path": "/skills/user_skills/awesome-copilot/SKILL.md",
+      "badgeColor": "blue"
+    },
+    {
+      "id": "owasp-top-10",
+      "name": "OWASP Top 10 Guardrails",
+      "category": "Security & Hardening",
+      "repository": "https://owasp.org/www-project-top-ten/",
+      "version": "2021.3",
+      "description": "OWASP Top 10 web application security guardrails, vulnerability identification, secure coding patterns, and defensive HTTP headers.",
+      "path": "/skills/user_skills/owasp-top-10/SKILL.md",
+      "badgeColor": "rose"
+    },
+    {
+      "id": "seo-skills",
+      "name": "Technical & Semantic SEO",
+      "category": "SEO & Growth",
+      "repository": "https://github.com/anonymousAAK/seo-skills",
+      "version": "2.1.0",
+      "description": "Technical & Semantic SEO engineering, Schema.org JSON-LD generation, OpenGraph/Twitter social cards, Core Web Vitals, and indexing rules.",
+      "path": "/skills/user_skills/seo-skills/SKILL.md",
+      "badgeColor": "teal"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "eo-demo-001",
+    "code": "EO-1024",
+    "customer_name": "Arthur Pendelton",
+    "email": "arthur.p@example.com",
+    "phone": "+1 (212) 555-8921",
+    "reservation_date": "2026-11-06",
+    "reservation_time": "19:30",
+    "guest_count": 4,
+    "special_request": "Window table overlooking hearth; Celebrating wedding anniversary.",
+    "status": "confirmed",
+    "created_at": "2026-10-30T18:20:00.000Z"
+  },
+  {
+    "id": "eo-demo-002",
+    "code": "EO-1025",
+    "customer_name": "Elena Rostova",
+    "email": "elena.rostova@example.com",
+    "phone": "+1 (917) 555-4310",
+    "reservation_date": "2026-11-07",
+    "reservation_time": "20:00",
+    "guest_count": 2,
+    "special_request": "Gluten sensitivity for one guest. Sommelier wine pairing requested.",
+    "status": "pending",
+    "created_at": "2026-10-31T14:15:00.000Z"
+  },
+  {
+    "id": "res_1793551261558_wehm0",
+    "code": "EO-9744",
+    "customer_name": "Julian Montgomery",
+    "email": "simo9696969696@gmail.com",
+    "phone": "+880 1704-743309",
+    "reservation_date": "2026-11-08",
+    "reservation_time": "19:30",
+    "guest_count": 4,
+    "special_request": "Anniversary table near hearth",
+    "status": "pending",
+    "created_at": "2026-11-01T16:41:01.558Z"
+  },
+  {
+    "id": "res_1793552720422_riorr",
+    "code": "EO-3086",
+    "customer_name": "Simo",
+    "email": "simo9696969696@gmail.com",
+    "phone": "+880 1704-743309",
+    "reservation_date": "2026-11-10",
+    "reservation_time": "20:00",
+    "guest_count": 2,
+    "special_request": "Patenga sea view dining",
+    "status": "pending",
+    "created_at": "2026-11-01T17:05:20.422Z"
+  }
+]
